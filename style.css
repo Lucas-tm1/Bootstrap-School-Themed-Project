@@ -1,0 +1,145 @@
+.lightblue {
+    background-color: #017ED8;
+}
+
+.greyblack {
+    background-color: #201E1E;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+}
+
+.darkblue {
+    background-color: #0269B3;
+}
+
+.tintedgrey {
+    background-color: #EFEFEF;
+    color: #636363;
+}
+
+.title {
+    font-family: "BioRhyme", serif;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.font1 {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.font2 {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.font3 {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 15px
+}
+
+.font4 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.font5 {
+    font-family: "BioRhyme", serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.font6 {
+    font-family: "Roboto", sans-serif;
+    font-weight: medium;
+    font-size: 15px;
+    text-decoration: underline;
+}
+
+.font7 {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 20px
+}
+
+.font8 {
+    font-family: "Roboto", sans-serif;
+    font-size: 9.8px;
+}
+
+.font9 {
+    font-family: "BioRhyme", serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.center {
+    margin-left: 100px;
+    gap: 20px;
+}
+
+.grey {
+    color: #636363;
+}
+
+.position1 {
+    margin-left: 125px;
+    margin-top: 50px;
+}
+
+.fontblue {
+    color: #0269B3
+}
+
+.position2 {
+    margin-left: 140px;
+    margin-top: 50px;
+}
+
+.position3 {
+    margin-left: 140px;
+    margin-top: 60px;
+}
+
+.position4 {
+    margin-left: 140px;
+    margin-top: 50px;
+}
+
+.position5 {
+    margin-left: 140px ;
+    margin-top: 25px;
+}
+
+.font10 {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+.font11 {
+    font-family: "Alegreya SC", serif;
+    font-weight: 500;
+}
+
+.font12 {
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+}
+
+.font13 {
+    font-family: "Roboto", sans-serif;
+    font-weight: medium;
+    font-size: 15px;
+    line-height: 28px;
+}
+
+.position6 {
+    margin-left: 140px;
+    margin-top:5px;
+}
